@@ -1,0 +1,27 @@
+{
+  "name": "deskify-server",
+  "version": "1.0.0",
+  "description": "Backend server for Deskify school helpdesk system",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "deskify",
+    "helpdesk",
+    "school",
+    "tickets",
+    "messaging"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
